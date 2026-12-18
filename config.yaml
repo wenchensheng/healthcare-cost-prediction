@@ -1,0 +1,19 @@
+# Pipeline configuration. Every dataset-specific value lives here, not in code.
+dataset:
+  target_column: charges
+  categorical_columns: [sex, smoker, region]
+  # Observed cost components of the target would leak; list any such columns
+  # in your dataset here and the pipeline drops (and reports) them.
+  leakage_columns: []
+  id_columns: []
+
+model:
+  max_iter: 100
+  learning_rate: 0.1
+  max_leaf_nodes: 31
+  random_state: 42
+
+cv:
+  n_splits: 5
+  shuffle: true
+  random_state: 42
