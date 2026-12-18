@@ -1,5 +1,7 @@
 # Healthcare Cost Prediction
 
+[![CI](https://github.com/wenchensheng/healthcare-cost-prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/wenchensheng/healthcare-cost-prediction/actions/workflows/ci.yml)
+
 Machine-learning pipelines for predicting individual healthcare costs with
 gradient boosting — modular, tested, and validated end to end on Kaggle.
 
