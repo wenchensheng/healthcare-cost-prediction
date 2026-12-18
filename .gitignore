@@ -1,7 +1,12 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.venv/
 # Data is not redistributed in this repo (see README)
 *.csv
+!examples/sample_insurance.csv
 metrics.json
 submission.csv
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
